@@ -1,0 +1,8 @@
+# Arquivos locais com credenciais reais
+.env
+*.local.js
+*.secret.js
+
+# Sistema operacional e editor
+.DS_Store
+.vscode/
