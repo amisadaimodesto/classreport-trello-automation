@@ -81,7 +81,7 @@
       rawName
         .replace(/\[[^\]]*\]|\([^)]*\)/g, "")
         .replace(
-          /\b(INATIVO|ATIVO|TRANCADO|CANCELADO|REPOSI[ÇC][ÃA]O|EXPERIMENTAL|VIP|BOOK\s*\d+)\b/gi,
+          /\b(INATIVAR|INATIVO|ATIVO|ANTIGO|TEENS|TRANCADO|CANCELADO|REPOSI[ÇC][ÃA]O|EXPERIMENTAL|VIP|BOOK\s*\d+)\b/gi,
           ""
         )
         .replace(/\s+-\s*$/, "")
